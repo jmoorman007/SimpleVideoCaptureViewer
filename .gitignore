@@ -1,0 +1,11 @@
+bin/
+obj/
+.gitdata/
+.vs/
+.dotnet/
+.nuget/
+.appdata/
+publish-expanded/
+publish-min-test*/
+*.user
+*.pdb
