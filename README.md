@@ -11,6 +11,7 @@ release\SimpleVideoCaptureViewer.exe
 ```
 
 This build includes a single-instance guard. If the app is already open, a second launch exits before trying to open the capture device.
+It also includes an embedded Windows application icon.
 
 ## Controls
 
@@ -24,13 +25,13 @@ This build includes a single-instance guard. If the app is already open, a secon
 Install the .NET SDK with Windows Desktop support, then run:
 
 ```powershell
-dotnet publish -c Release --self-contained true -r win-x64 /p:PublishSingleFile=true /p:IncludeNativeLibrariesForSelfExtract=true /p:PublishReadyToRun=true
+.\build.ps1
 ```
 
-The output will be under:
+The release executable will be copied to:
 
 ```text
-bin\Release\net8.0-windows10.0.17763.0\win-x64\publish\
+release\SimpleVideoCaptureViewer.exe
 ```
 
 ## Notes

@@ -15,6 +15,7 @@
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <Product>SimpleVideoCaptureViewer</Product>
     <Description>Simple Windows video capture viewer</Description>
+    <ApplicationIcon>SimpleVideoCaptureViewer.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
